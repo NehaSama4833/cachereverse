@@ -1,0 +1,55 @@
+== rep 1 direct
+    Latency   345.87us   77.82us   2.09ms   83.98%
+  Latency Distribution
+     50%  330.00us
+     99%  600.00us
+Requests/sec:  91746.98
+== rep 1 nginx
+    Latency   648.93us  104.88us   5.23ms   82.64%
+  Latency Distribution
+     50%  646.00us
+     99%    0.88ms
+Requests/sec:  48857.77
+== rep 1 cachereverse
+    Latency     1.78ms  825.40us  25.67ms   90.16%
+  Latency Distribution
+     50%    1.67ms
+     99%    3.61ms
+Requests/sec:  18151.91
+== rep 2 direct
+    Latency   335.89us   68.73us   2.63ms   85.31%
+    Req/Sec    47.75k     4.75k   60.58k    83.50%
+  Latency Distribution
+     50%  328.00us
+     99%  545.00us
+Requests/sec:  94945.66
+== rep 2 nginx
+    Latency   695.93us  178.09us   8.85ms   84.16%
+  Latency Distribution
+     50%  663.00us
+     99%    1.21ms
+Requests/sec:  45562.65
+== rep 2 cachereverse
+    Latency     1.77ms  612.18us   8.51ms   77.26%
+  Latency Distribution
+     50%    1.67ms
+     99%    3.83ms
+Requests/sec:  18010.09
+== rep 3 direct
+    Latency   333.87us  167.82us   4.26ms   96.32%
+  Latency Distribution
+     50%  327.00us
+     99%  537.00us
+Requests/sec:  97113.60
+== rep 3 nginx
+    Latency   653.84us  108.76us   3.10ms   81.61%
+  Latency Distribution
+     50%  647.00us
+     99%    1.02ms
+Requests/sec:  48392.42
+== rep 3 cachereverse
+    Latency     1.74ms  503.09us   6.75ms   76.40%
+  Latency Distribution
+     50%    1.68ms
+     99%    3.27ms
+Requests/sec:  18284.62

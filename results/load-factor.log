@@ -1,0 +1,30 @@
+== load factor 1.25
+seed 1 rate 3 prefix-bounded    n=176 err=0 ttft p50=849ms p99=3451ms cached=50% busiest=36%
+== load factor 1.5
+seed 1 rate 3 prefix-bounded    n=176 err=0 ttft p50=855ms p99=3169ms cached=51% busiest=36%
+== load factor 2
+seed 1 rate 3 prefix-bounded    n=176 err=0 ttft p50=453ms p99=3243ms cached=57% busiest=35%
+== load factor 3
+seed 1 rate 3 prefix-bounded    n=176 err=0 ttft p50=142ms p99=3246ms cached=74% busiest=36%
+== load factor none
+seed 1 rate 3 prefix-greedy     n=176 err=0 ttft p50=153ms p99=2982ms cached=72% busiest=36%
+== load factor 1.25
+seed 2 rate 3 prefix-bounded    n=188 err=0 ttft p50=211ms p99=2533ms cached=57% busiest=39%
+== load factor 1.5
+seed 2 rate 3 prefix-bounded    n=188 err=0 ttft p50=898ms p99=4905ms cached=45% busiest=40%
+== load factor 2
+seed 2 rate 3 prefix-bounded    n=188 err=0 ttft p50=983ms p99=3801ms cached=41% busiest=40%
+== load factor 3
+seed 2 rate 3 prefix-bounded    n=188 err=0 ttft p50=169ms p99=3759ms cached=71% busiest=46%
+== load factor none
+seed 2 rate 3 prefix-greedy     n=188 err=0 ttft p50=172ms p99=3710ms cached=71% busiest=46%
+== load factor 1.25
+seed 3 rate 3 prefix-bounded    n=202 err=0 ttft p50=1215ms p99=4591ms cached=45% busiest=35%
+== load factor 1.5
+seed 3 rate 3 prefix-bounded    n=202 err=0 ttft p50=1484ms p99=5639ms cached=42% busiest=34%
+== load factor 2
+seed 3 rate 3 prefix-bounded    n=202 err=0 ttft p50=270ms p99=5656ms cached=64% busiest=38%
+== load factor 3
+seed 3 rate 3 prefix-bounded    n=202 err=0 ttft p50=901ms p99=7743ms cached=59% busiest=36%
+== load factor none
+seed 3 rate 3 prefix-greedy     n=202 err=0 ttft p50=209ms p99=5530ms cached=65% busiest=36%

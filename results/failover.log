@@ -1,0 +1,6 @@
+seed 1 rate 2 round-robin       n=122 err=2 ttft p50=995ms p99=4362ms cached=30% busiest=43%
+seed 1 rate 2 prefix-bounded    n=122 err=0 ttft p50=1459ms p99=9779ms cached=43% busiest=50%
+seed 2 rate 2 round-robin       n=124 err=0 ttft p50=967ms p99=3970ms cached=31% busiest=41%
+seed 2 rate 2 prefix-bounded    n=124 err=2 ttft p50=983ms p99=3860ms cached=43% busiest=45%
+seed 3 rate 2 round-robin       n=149 err=4 ttft p50=1504ms p99=11943ms cached=30% busiest=43%
+seed 3 rate 2 prefix-bounded    n=149 err=1 ttft p50=2422ms p99=10712ms cached=32% busiest=43%
